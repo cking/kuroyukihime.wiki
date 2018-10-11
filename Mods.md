@@ -1,34 +1,64 @@
 ## Tech
 
-### Actually Additions
-Actually Additions is a collection of blocks and items that focusses on RF based enhancements
-
-#### Actually Baubles
-This converts the magnet of actually additions into a bauble
-
-#### ActuallyComputers
-This mod turns actually additions into open computer peripherals
-
-### Advanced Generators
-This is a dynamic multi block structure that allows generating RF from several sources
+* Actually Additions
+  * Actually Baubles
+  * Actually Computers
+* Advanced Generators
+* Immersive Engineering
+  * Alternating Flux
+* Better With Mods
+  * Better with Addons
+  * Better With Engineering
 
 ## Magic
 
-## Agriculture
+* Astral Sorcery
+* Better Builder's Wands
+* Blood Magic
+  * Blood Arsenal
+* Botania
+  * Botania Tweaks
 
-### AgriCraft
-Crop sticks, crop genetics and watering system
+## Farming
+
+* AgriCraft
+* AutoPlant
+* Bonsai Trees
 
 ## Utility
 
-### /dank/null
-/dank/null adds a block that collects one or more stacks of an item in a single block and voids any item of the same type that would overflow the storage.
-
-It is similar to the /dev/null added by OpenBlocks, but more advanced.
-
-### Akashic Tome
-Collect all them books in a single tome.
+* /dank/null
+* Akashic Tome
+* Extra Utilities 2
+  * AngelRing 2 Bauble
 
 ## Misc
 
+* Bad Wither No Cookie! Reloaded
+* Baubles
+* Better Railroads
+
+## Furniture
+
+* BiblioCraft
+* Blockcraftery
+
 ## Client
+
+* Ambient Sounds
+* Better Advancements
+* Better Foliage
+* BetterFPS
+* Blur
+
+## Core
+
+* AppleCore
+* AttributeFix
+* AutoRegLib
+* B.A.S.E
+* BD Lib
+* Better With Lib
+* BinnieCore
+* Bookshelf
+* Brandon's Core
