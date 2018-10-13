@@ -13,9 +13,6 @@
   * Immersive Tech
   * Immersive Tech Ore Dictionary
   * Questionably Immersive
-* Better With Mods
-  * Better with Addons
-  * Better With Engineering
 * Forestry
   * Career Bees
   * Gendustry
